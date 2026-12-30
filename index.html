@@ -1,116 +1,60 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Was That? | A leaf. It was a leaf.</title>
+<meta name="description" content="A bird walks page where a pair of binoculars moves over a blue forest and finds leaves, and then something big, as you scroll.">
+<link rel="icon" href="img/tou.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">What Was That?</a>
+  <nav aria-label="Main"><a href="#make">Look</a><a href="#menu">Birds</a><a href="#about">Guide</a><a href="#find">Quiet</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="far"></div>
+  <h1><span><i>A leaf.</i></span> <span><i>It was a leaf.</i></span></h1>
+  <div class="tb"><img src="img/tou.webp" alt="A toucan on a branch" width="620" height="543"></div>
+  <div class="say"><p>Six walks with somebody who can hear a bird, point at it, and be right.</p><a class="btn" href="#menu">See the birds</a></div>
+</div></section>
 
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="bx"><rect width="600" height="600" rx="40"/></clipPath><clipPath id="ey"><circle class="ec" r="122"/><circle class="ec" r="122"/></clipPath></defs><g clip-path="url(#bx)"><image href="img/wood.webp" x="-150" y="0" width="900" height="600"/><rect width="600" height="600" fill="#0b2347" opacity=".74"/><g clip-path="url(#ey)"><g id="in"><rect width="600" height="600" fill="#8fd0ff"/><image href="img/wood.webp" x="-290" y="-90" width="1180" height="787"/><g id="f1"><path d="M0 0Q-46-64 0-128Q46-64 0 0ZM0 0V-104" fill="#59c06a" stroke="#2f8a4a" stroke-width="6"/></g><g id="f2"><path d="M-90 30L80-20M10 0L36-54" stroke="#7d5638" stroke-width="17" stroke-linecap="round"/></g><g id="f3"><path d="M0 0Q-46-64 0-128Q46-64 0 0ZM0 0V-104" fill="#ffb01f" stroke="#d98a0c" stroke-width="6"/></g></g><g id="f4"><g transform="scale(2.3) translate(-306 -150)"><path d="M40 330Q200 300 370 334" stroke="#6b4a36" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M130 230L70 386L150 300Z" fill="#0c1526"/><path d="M104 250Q110 150 210 140Q300 150 280 240Q262 316 190 316Q110 314 104 250Z" fill="#17233b"/><circle cx="236" cy="136" r="60" fill="#17233b"/><path d="M206 176Q290 190 262 262Q240 300 214 270Q190 226 206 176Z" fill="#fff3d6"/><path d="M286 118Q386 108 386 196Q380 212 366 196Q340 160 284 166Z" fill="#ff7a2e"/><path d="M286 142Q340 138 374 190" fill="none" stroke="#17233b" stroke-width="5"/><path d="M112 240Q140 178 204 206Q214 286 128 306Q104 284 112 240Z" fill="#0c1526"/><circle cx="252" cy="124" r="17" fill="#fff"/><circle cx="256" cy="125" r="9" fill="#17233b"/><path d="M186 312V336M214 312V336" stroke="#ff7a2e" stroke-width="9" stroke-linecap="round"/></g></g><g id="fg" fill="#fff"><circle class="ec" r="122" opacity=".12"/></g></g><g fill="none" stroke="#0b2347" stroke-width="16"><circle class="ec" r="129"/><circle class="ec" r="129"/></g><g fill="none" stroke="#ff7a2e" stroke-width="7"><circle class="ec" r="138"/><circle class="ec" r="138"/></g><g id="tx"><rect x="180" y="24" width="240" height="78" rx="39" fill="#fff"/><text x="300" y="79" text-anchor="middle" font-size="44" fill="#0b2347" id="tt">Leaf</text></g></g></svg></div>
+  <div><h2>There! No. There!</h2><ol id="steps">
+    <li><h3>Something green</h3><p>It moved! In the wind. It is a leaf.</p></li>
+    <li><h3>Something brown</h3><p>It is not moving. It is a stick.</p></li>
+    <li><h3>Something orange</h3><p>An orange leaf. You are getting better.</p></li>
+    <li><h3>Oh</h3><p>It has been behind you since eleven o’clock.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">You might see one</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-      <title>Responsive navbar with search and login - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         <nav class="nav container">
-            <a href="#" class="nav__logo">Logo</a>
-
-            <div class="nav__menu" id="nav-menu">
-               <ul class="nav__list">
-                  <li class="nav__item">
-                     <a href="#" class="nav__link">Home</a>
-                  </li>
-
-                  <li class="nav__item">
-                     <a href="#" class="nav__link">About Us</a>
-                  </li>
-
-                  <li class="nav__item">
-                     <a href="#" class="nav__link">Services</a>
-                  </li>
-
-                  <li class="nav__item">
-                     <a href="#" class="nav__link">Featured</a>
-                  </li>
-
-                  <li class="nav__item">
-                     <a href="#" class="nav__link">Contact Me</a>
-                  </li>
-               </ul>
-
-               <!-- Close button -->
-               <div class="nav__close" id="nav-close">
-                  <i class="ri-close-line"></i>
-               </div>
-            </div>
-
-            <div class="nav__actions">
-               <!-- Search button -->
-               <i class="ri-search-line nav__search" id="search-btn"></i>
-
-               <!-- Login button -->
-               <i class="ri-user-line nav__login" id="login-btn"></i>
-
-               <!-- Toggle button -->
-               <div class="nav__toggle" id="nav-toggle">
-                  <i class="ri-menu-line"></i>
-               </div>
-            </div>
-         </nav>
-      </header>
-
-      <!--==================== SEARCH ====================-->
-      <div class="search" id="search">
-         <form action="" class="search__form">
-            <i class="ri-search-line search__icon"></i>
-            <input type="search" placeholder="What are you looking for?" class="search__input">
-         </form>
-
-         <i class="ri-close-line search__close" id="search-close"></i>
-      </div>
-
-      <!--==================== LOGIN ====================-->
-      <div class="login" id="login">
-         <form action="" class="login__form">
-            <h2 class="login__title">Log In</h2>
-            
-            <div class="login__group">
-               <div>
-                  <label for="email" class="login__label">Email</label>
-                  <input type="email" placeholder="Write your email" id="email" class="login__input">
-               </div>
-               
-               <div>
-                  <label for="password" class="login__label">Password</label>
-                  <input type="password" placeholder="Enter your password" id="password" class="login__input">
-               </div>
-            </div>
-
-            <div>
-               <p class="login__signup">
-                  You do not have an account? <a href="#">Sign up</a>
-               </p>
-   
-               <a href="#" class="login__forgot">
-                  You forgot your password
-               </a>
-   
-               <button type="submit" class="login__button">Log In</button>
-            </div>
-         </form>
-
-         <i class="ri-close-line login__close" id="login-close"></i>
-      </div>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <img src="assets/img/bg-image.png" alt="image" class="main__bg">
-      </main>
-      
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Femi hears everything</h2><p class="rise">Femi walks in front, stops, puts one hand up, and says a Latin word. Then you look for ten minutes at a branch.</p><p class="rise">Femi has never pointed at a leaf. We checked the whole book.</p></div>
+  <div class="pic2 rise"><img src="img/owl.webp" alt="An owl on a branch" width="606" height="484" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/tree.webp" alt="Dark blue trees with hills behind them" width="1300" height="837" loading="lazy"></div>
+  <div><h2 class="rise">Can I talk?</h2><p class="rise">You can whisper. You can also eat, if it is a banana. Not crisps. We had a crisps person in March.</p><p class="rise"><a class="btn" href="#menu">Choose a bird</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(30vw,480px)"><span style="--i:0">S</span><span style="--i:1">h</span><span style="--i:2">h</span><span style="--i:3">h</span><span style="--i:4">h</span></p><div class="wrap foot"><p>You scared it. Well done.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your walk</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Book my walks</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
